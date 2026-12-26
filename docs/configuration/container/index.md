@@ -519,6 +519,16 @@ Show the list of all active containers.
 Show the local container images.
 ```
 
+```{opcmd} show container interface
+
+Show the host-side network interface used by each container.
+```
+
+```{opcmd} show container interface json
+
+Show the host-side network interface used by each container in JSON format.
+```
+
 ```{opcmd} show container log \<containername\>
 
 Show logs from a given container
